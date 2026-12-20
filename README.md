@@ -14,3 +14,13 @@ The contracts below describe the target. No server API has been released.
 - [Source provenance and licensing](docs/provenance.md)
 
 Go 1.27.5 is the baseline shared with the SDK. No adjacent checkout is required.
+
+## Check a clean checkout
+
+Run `make verify` with Go 1.27.5, Make, Bash and Git. It checks all discovered
+modules sequentially and fails on a skipped or empty test run. The bootstrap
+uses the standard library and runs offline with `GOPROXY=off`.
+
+- [Contribution and verification guide](CONTRIBUTING.md)
+- [Production and auxiliary modules](design/modules.tsv)
+- [Build comparison and decision](docs/build.md)
