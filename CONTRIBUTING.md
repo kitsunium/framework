@@ -1,6 +1,10 @@
 # Contributing to Kitsunium Framework
 
-Use a focused branch and a pull request against `main`. Link the migration
+Use a focused branch and a pull request against `develop`. Its checks start when
+it is marked ready. `main` moves only by a promotion, which runs them again
+([kodflow/post-commit](https://github.com/kodflow/post-commit/blob/main/flow/README.md)).
+
+Link the migration
 ticket, describe any intentional API break and its replacement, and record
 the tested revisions, commands, limitations and rollback. Preserve [source
 provenance](docs/provenance.md), notices and the tests that motivated each
